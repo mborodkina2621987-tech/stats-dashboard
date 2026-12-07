@@ -1,0 +1,1160 @@
+{
+  "platform": "threads",
+  "handle": "marketplacecard",
+  "fetched_at": "2026-12-07T21:19:25.684662+00:00",
+  "profile": {
+    "success": true,
+    "credits_remaining": 5993,
+    "credits_charged": 1,
+    "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GK4sKSuGbgRLDV5AAGlNuxeMKRIjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=bS-gcoIfg1UQ7kNvwFGeOGO&_nc_oc=AdrsJriHlKAzGQpwfE-EHKy-fc7GRO7o0vQtbUJX7qEMHLgPCAy5mjsua6ngxNWxdmU&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=pYEp8F20oBJoAxrV8lIWfw&_nc_ss=78389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVWDstU5ZXhRWA0OB6lVOBC4hqeCwNDycYM7ygcw7SVSA&oe=6B1D0684",
+    "friendship_status": null,
+    "has_onboarded_to_text_post_app": true,
+    "pk": "19548057413",
+    "text_post_app_is_private": false,
+    "username": "marketplacecard",
+    "text_post_app_remove_mention_entrypoint": null,
+    "platform_newsletter_info": null,
+    "platform_podcast_info": null,
+    "platform_podcast_episode_info": null,
+    "follower_count": 1,
+    "profile_context_facepile_users": null,
+    "text_post_app_public_views": null,
+    "hd_profile_pic_versions": [
+      {
+        "height": 320,
+        "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s320x320_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GK4sKSuGbgRLDV5AAGlNuxeMKRIjbmNDAQAB3203200j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bS-gcoIfg1UQ7kNvwFGeOGO&_nc_oc=AdrsJriHlKAzGQpwfE-EHKy-fc7GRO7o0vQtbUJX7qEMHLgPCAy5mjsua6ngxNWxdmU&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=pYEp8F20oBJoAxrV8lIWfw&_nc_ss=78389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWo3e9V2LvivrVd_V1Pd4Vr8coGGOAHXNfnwy6SrKq7cA&oe=6B1D0684",
+        "width": 320
+      },
+      {
+        "height": 640,
+        "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GK4sKSuGbgRLDV5AAGlNuxeMKRIjbmNDAQAB6406400j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bS-gcoIfg1UQ7kNvwFGeOGO&_nc_oc=AdrsJriHlKAzGQpwfE-EHKy-fc7GRO7o0vQtbUJX7qEMHLgPCAy5mjsua6ngxNWxdmU&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=pYEp8F20oBJoAxrV8lIWfw&_nc_ss=78389&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU6NrnK7HAiu45iFi6RbI83G_A-t6M_eSXC2azJiqCqQA&oe=6B1D0684",
+        "width": 640
+      }
+    ],
+    "is_verified": false,
+    "biography": "AI пишет описание, название и 30 SEO-тегов для карточек Wildberries — за 30 секунд. Первые 5 бесплатно.",
+    "text_app_biography": {
+      "text_fragments": {
+        "fragments": [
+          {
+            "fragment_type": "plaintext",
+            "link_fragment": null,
+            "mention_fragment": null,
+            "plaintext": "AI пишет описание, название и 30 SEO-тегов для карточек Wildberries — за 30 секунд. Первые 5 бесплатно.",
+            "looking_for_recs_fragment": null,
+            "cashtag_fragment": null,
+            "inline_sticker_fragment": null,
+            "math_fragment": null,
+            "linkified_web_url": null,
+            "linkified_in_app_url": null,
+            "styling_info": null
+          }
+        ]
+      }
+    },
+    "full_name": "Marketplace Card • AI для WB",
+    "bio_links": [
+      {
+        "url": "http://marketplacecard.ru",
+        "lynx_url": "https://l.threads.com/?u=http%3A%2F%2Fmarketplacecard.ru%2F&e=AUAScASOZxFSIJYikf10PgLt5Rgy1x38otw2WIJ-ZJ7aZ-Id2hHwvyIWyExMvIArkYues7WgZyGudc0eIxjM7kIZt4_jaGJ3MmaOJYB52CzDqc8o44XWMZPfidecKKVm",
+        "link_id": "18376845616203232",
+        "title": "",
+        "is_verified": false
+      }
+    ],
+    "profile_tags": {
+      "edges": []
+    },
+    "transparency_label": null,
+    "show_text_post_app_badge": true,
+    "gating": null,
+    "id": "19548057413"
+  },
+  "posts": {
+    "success": true,
+    "credits_remaining": 5992,
+    "credits_charged": 1,
+    "posts": [
+      {
+        "id": "3948839923121693914_19548057413",
+        "pk": "3948839923121693914",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "За выходные Wildberries начал выплачивать компенсации 88 000 селлерам, чьи товары сгорели в Электростали и Котовске. Ким лично объявила 22 июля: «В первую очередь начинаем начисления для самых маленьких предпринимателей.» Как считается: WB симулирует продажу утраченного SKU по скорости оборота ДО атаки. Не полная стоимость. Не рыночная. Симулятор. Реальные суммы из опубликованных кейсов: — 1 500 000 ₽ убытка → 37 000 ₽ выплата (2,5%) — 25 000 ₽ себестоимости → 1 300 ₽ (5,2%)",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 1,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "За выходные Wildberries начал выплачивать компенсации 88 000 селлерам, чьи товары сгорели в Электростали и Котовске. Ким лично объявила 22 июля: «В первую очередь начинаем начисления для самых маленьких предпринимателей.» Как считается: WB симулирует продажу утраченного SKU по скорости оборота ДО атаки. Не полная стоимость. Не рыночная. Симулятор. Реальные суммы из опубликованных кейсов: — 1 500 000 ₽ убытка → 37 000 ₽ выплата (2,5%) — 25 000 ₽ себестоимости → 1 300 ₽ (5,2%)",
+          "pk": "18108336206327115",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "DbNGPz8jKTa",
+        "image_versions2": {
+          "candidates": []
+        },
+        "original_height": 612,
+        "original_width": 612,
+        "accessibility_caption": null,
+        "video_versions": null,
+        "has_audio": null,
+        "media_type": 19,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 1,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1784958423,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzk0ODgzOTkyMzEyMTY5MzkxNCIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMTZ8Mzk0ODgzOTkyMzEyMTY5MzkxNHwxOTU0ODA1NzQxM3xiM2M1MTUxNDM1NTkzODY2OGE2MmU4ZmJkNmQ2Yjk5MzMzYzU1NmI3MzZlNjNkNGNhNTc4NWFmNTg3OGIwMzU3In0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/DbNGPz8jKTa"
+      },
+      {
+        "id": "3947441353223187715_19548057413",
+        "pk": "3947441353223187715",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": {
+            "display_url": "marketplacecard.ru",
+            "favicon_url": null,
+            "image_url": null,
+            "title": "marketplacecard.ru",
+            "url": "https://l.threads.com/?u=http%3A%2F%2Fmarketplacecard.ru%2F&e=AUC9vIj1SK-zXu9a40r_DRHU1x9RCm0lkRYE5ZhoqlzpgMlekd40kKSQ2AerEInk1KAdWEzRi4j5iqBsRffGN20D-hDo6Pe8MWVHSwMfJ0qKpYF8zn351pn3GpmOAkYv"
+          },
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "Это описание карточки WB написала не я.\n\nНаписал AI за 30 секунд. Ключевые слова прописал сам, теги подобрал, название сгенерил в 3 вариантах.\n\nКопирайтер WB: 500-3 000 ₽ за 1 карточку, 1-2 дня работы.\nМой AI: 30 сек, 5 бесплатных карточек.\n\n",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "link",
+                "link_fragment": {
+                  "display_text": "marketplacecard.ru",
+                  "uri": "http://marketplacecard.ru"
+                },
+                "mention_fragment": null,
+                "plaintext": "marketplacecard.ru",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "\nПромо INSTA — 10 бесплатных.\n\n#вайлдберриз #wildberries #wbселлер #маркетплейс #ai",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "Это описание карточки WB написала не я.\n\nНаписал AI за 30 секунд. Ключевые слова прописал сам, теги подобрал, название сгенерил в 3 вариантах.\n\nКопирайтер WB: 500-3 000 ₽ за 1 карточку, 1-2 дня работы.\nМой AI: 30 сек, 5 бесплатных карточек.\n\nmarketplacecard.ru\nПромо INSTA — 10 бесплатных.\n\n#вайлдберриз #wildberries #wbселлер #маркетплейс #ai",
+          "pk": "17903462568310728",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "DbIIP8Oji0D",
+        "image_versions2": {
+          "candidates": []
+        },
+        "original_height": 612,
+        "original_width": 612,
+        "accessibility_caption": null,
+        "video_versions": null,
+        "has_audio": null,
+        "media_type": 19,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1784791701,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzk0NzQ0MTM1MzIyMzE4NzcxNSIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMjd8Mzk0NzQ0MTM1MzIyMzE4NzcxNXwxOTU0ODA1NzQxM3xkYzhmZWM1Y2YzNTUxM2JkNDYwNTFmNGExYWRlNjgzY2ZkOWEzOGExNTBmOGI5MDM4NWYzMmIyMzc5MzdlM2ZjIn0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/DbIIP8Oji0D"
+      },
+      {
+        "id": "3944053147769306805_19548057413",
+        "pk": "3944053147769306805",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": {
+            "display_url": "marketplacecard.ru",
+            "favicon_url": null,
+            "image_url": null,
+            "title": "marketplacecard.ru",
+            "url": "https://l.threads.com/?u=http%3A%2F%2Fmarketplacecard.ru%2Fblog%2Fwb-dron-oferta-98-kto-platit&e=AUD9gCGHXCJqpdaIvIoyhiapHY5zULIffEeX2BN4vZzwBaIopTkObP7YcUtzIYYP61j0CwAvaEdPID-RI8L9ct7NajQaDVKV0xZCJwIIpdzIrtWdg409jJ7l6jUlxgmq"
+          },
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "Оферта WB №98 действует сейчас (7—19 июля 2026). Именно в ней 7 июля впервые появился п. 11.3.4 подпункт 6 — БПЛА в форс-мажоре. В №97 (до 6 июля) такого пункта не было вообще.\n\n20 июля вступает №99 — БПЛА в ней сохранён.\n\nVerified в PDF всех 3 версий: ",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "link",
+                "link_fragment": {
+                  "display_text": "seller.wildberries.ru/terms",
+                  "uri": "http://seller.wildberries.ru/terms"
+                },
+                "mention_fragment": null,
+                "plaintext": "seller.wildberries.ru/terms",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": " → «Показать архивные оферты».\n\nРазбор с формулой компенсации: ",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "link",
+                "link_fragment": {
+                  "display_text": "marketplacecard.ru/blog…",
+                  "uri": "http://marketplacecard.ru/blog/wb-dron-oferta-98-kto-platit"
+                },
+                "mention_fragment": null,
+                "plaintext": "marketplacecard.ru/blog/wb-dron-oferta-98-kto-platit",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "\n\nПодпишись на ",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "mention",
+                "link_fragment": null,
+                "mention_fragment": {
+                  "mention_type": "text_app_profile",
+                  "mentioned_user": {
+                    "username": "marketplacecard",
+                    "id": "19548057413"
+                  }
+                },
+                "plaintext": "@marketplacecard",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              },
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": " — читаем изменения WB с первоисточника.",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "Оферта WB №98 действует сейчас (7—19 июля 2026). Именно в ней 7 июля впервые появился п. 11.3.4 подпункт 6 — БПЛА в форс-мажоре. В №97 (до 6 июля) такого пункта не было вообще.\n\n20 июля вступает №99 — БПЛА в ней сохранён.\n\nVerified в PDF всех 3 версий: seller.wildberries.ru/terms → «Показать архивные оферты».\n\nРазбор с формулой компенсации: marketplacecard.ru/blog/wb-dron-oferta-98-kto-platit\n\nПодпишись на @marketplacecard — читаем изменения WB с первоисточника.",
+          "pk": "17980637613023901",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "Da8F3EADP61",
+        "image_versions2": {
+          "candidates": []
+        },
+        "original_height": 612,
+        "original_width": 612,
+        "accessibility_caption": null,
+        "video_versions": null,
+        "has_audio": null,
+        "media_type": 19,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1784387795,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzk0NDA1MzE0Nzc2OTMwNjgwNSIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMTF8Mzk0NDA1MzE0Nzc2OTMwNjgwNXwxOTU0ODA1NzQxM3wwNGY5NDAyODdhNDdkNjM4ZGFhODhiMTIxYzNlZWZhYWNhMjZlNjVkM2U1MjY4ZTk2MGQ3OGRhODRmMjlkZjNhIn0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/Da8F3EADP61"
+      },
+      {
+        "id": "3943471027976030386_19548057413",
+        "pk": "3943471027976030386",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "Одна карточка WB руками: часа два. Тридцать SEO-тегов, три названия, полное описание.\nОдна карточка через AI: тридцать секунд.\n\nЧто делаешь с сэкономленным временем — новые товары или наконец выходной?",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 6,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "Одна карточка WB руками: часа два. Тридцать SEO-тегов, три названия, полное описание.\nОдна карточка через AI: тридцать секунд.\n\nЧто делаешь с сэкономленным временем — новые товары или наконец выходной?",
+          "pk": "18095437079094654",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "Da6BgGsjkiy",
+        "image_versions2": {
+          "candidates": []
+        },
+        "original_height": 612,
+        "original_width": 612,
+        "accessibility_caption": null,
+        "video_versions": null,
+        "has_audio": null,
+        "media_type": 19,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1784318401,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzk0MzQ3MTAyNzk3NjAzMDM4NiIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMDN8Mzk0MzQ3MTAyNzk3NjAzMDM4NnwxOTU0ODA1NzQxM3w4OGUyNWI4MWMxYTVhOGVkNGMyNWY4ODM1YTJhOTBjMjZhM2NhYjNjZTZkZDA4NmM5OGQxZjZjZDY1NjZhYmYxIn0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": true,
+        "url": "https://www.threads.com/@marketplacecard/post/Da6BgGsjkiy"
+      },
+      {
+        "id": "3943461733096285353_19548057413",
+        "pk": "3943461733096285353",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": []
+          },
+          "reshare_count": null,
+          "direct_reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": null,
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "Da5_Y2KjOSp",
+        "image_versions2": {
+          "candidates": [
+            {
+              "height": 1136,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9OIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQVs1gyPr7xI8whKErEKtK_0hRXEzrTxRgT2whIqEq8f5A&oe=6B1D0D06",
+              "width": 640
+            },
+            {
+              "height": 852,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=dst-jpg_e15_p480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUBMwtb-WAkV0IenDat0BL3N_4f-QOzBJunXfrWIbd9vA&oe=6B1D0D06",
+              "width": 480
+            },
+            {
+              "height": 568,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=dst-jpg_e15_p320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUv1JfR2WS16o5DPpgcNIgOeL8cRbXQiF1SZhwrsFNUyg&oe=6B1D0D06",
+              "width": 320
+            },
+            {
+              "height": 426,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=dst-jpg_e15_p240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXCz-PZq5fUptRWE2pEAZ7yt8XL2mV57f42xAA0gcufXg&oe=6B1D0D06",
+              "width": 240
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWtdNDuawwBqJ-r0UmvEYmNz9wyPPpsTQZ-FuvOp8XXFA&oe=6B1D0D06",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWtdNDuawwBqJ-r0UmvEYmNz9wyPPpsTQZ-FuvOp8XXFA&oe=6B1D0D06",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWtdNDuawwBqJ-r0UmvEYmNz9wyPPpsTQZ-FuvOp8XXFA&oe=6B1D0D06",
+              "width": 640
+            },
+            {
+              "height": 480,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s480x480_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXj30RNz4L8WriN6qqd3tfxUOQiQEbQEq_snghLWlJgYg&oe=6B1D0D06",
+              "width": 480
+            },
+            {
+              "height": 320,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s320x320_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUcxVvhIzTuJdWdC3yFwf2llpgvYHDJZIEJ0cmBsRWy7A&oe=6B1D0D06",
+              "width": 320
+            },
+            {
+              "height": 240,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s240x240_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUXu9cxnOtSw7gpHdNUaSujDo1qHknLyD8fcZ-KVDvAeg&oe=6B1D0D06",
+              "width": 240
+            },
+            {
+              "height": 150,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/748306265_1379160584153234_1444784100299532497_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MzQ2MTczMzA5NjI4NTM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=gnBlkQdDD8sQ7kNvwFfKymR&_nc_oc=AdrvzFlnV_m4J0OtILh3Ht9WNd9LcqGP6WpVztAATTRoZER-GEm4X5IiKJW46_7t6n0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWLA9DCQV9gooyvUHE86TQYaiY_v0lBfoxitAJyV5IFOA&oe=6B1D0D06",
+              "width": 150
+            }
+          ]
+        },
+        "original_height": 1920,
+        "original_width": 1080,
+        "accessibility_caption": null,
+        "video_versions": [
+          {
+            "type": 101,
+            "url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m367/AQMuvQIGI46WaV1LrLo2143XL5S_3x_MTl2QmibNQHgYY2J3zNJ6VnWwg4MQpZTOipjtvWiYg-A0dq3UMXK-j6jZF8hFb5iBlJT68edJ0A.mp4?_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=Wd2oJZ2A-XsQ7kNvwHPM_GE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAucHJvZ3Jlc3NpdmVfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI3NjU4MDg5OTMzODEwNTQ3LCJhc3NldF9hZ2VfZGF5cyI6MTQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-JThS9LjHdORBVn281mzZnuxP8FVtgzfnOXorLE0dXRDZEptpD6xg8q-IDmi1nUxI37ZS1ozDn43agHaFiUYmlVuyyXdao2QVQ8ng8jG0ksLi9KwmOqGc6CdJU&oh=00_AQV6c5ysWWI6hiMVaYCyoNCx262A353fCP8hAw9nukDH-w&oe=6B1CE8C4"
+          },
+          {
+            "type": 102,
+            "url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m367/AQMuvQIGI46WaV1LrLo2143XL5S_3x_MTl2QmibNQHgYY2J3zNJ6VnWwg4MQpZTOipjtvWiYg-A0dq3UMXK-j6jZF8hFb5iBlJT68edJ0A.mp4?_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=Wd2oJZ2A-XsQ7kNvwHPM_GE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAucHJvZ3Jlc3NpdmVfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI3NjU4MDg5OTMzODEwNTQ3LCJhc3NldF9hZ2VfZGF5cyI6MTQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-JThS9LjHdORBVn281mzZnuxP8FVtgzfnOXorLE0dXRDZEptpD6xg8q-IDmi1nUxI37ZS1ozDn43agHaFiUYmlVuyyXdao2QVQ8ng8jG0ksLi9KwmOqGc6CdJU&oh=00_AQV6c5ysWWI6hiMVaYCyoNCx262A353fCP8hAw9nukDH-w&oe=6B1CE8C4"
+          },
+          {
+            "type": 103,
+            "url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m367/AQMuvQIGI46WaV1LrLo2143XL5S_3x_MTl2QmibNQHgYY2J3zNJ6VnWwg4MQpZTOipjtvWiYg-A0dq3UMXK-j6jZF8hFb5iBlJT68edJ0A.mp4?_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=Wd2oJZ2A-XsQ7kNvwHPM_GE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAucHJvZ3Jlc3NpdmVfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI3NjU4MDg5OTMzODEwNTQ3LCJhc3NldF9hZ2VfZGF5cyI6MTQzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-JThS9LjHdORBVn281mzZnuxP8FVtgzfnOXorLE0dXRDZEptpD6xg8q-IDmi1nUxI37ZS1ozDn43agHaFiUYmlVuyyXdao2QVQ8ng8jG0ksLi9KwmOqGc6CdJU&oh=00_AQV6c5ysWWI6hiMVaYCyoNCx262A353fCP8hAw9nukDH-w&oe=6B1CE8C4"
+          }
+        ],
+        "has_audio": true,
+        "media_type": 2,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1784317295,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzk0MzQ2MTczMzA5NjI4NTM1MyIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMzV8Mzk0MzQ2MTczMzA5NjI4NTM1M3wxOTU0ODA1NzQxM3w4NmEwMmU4NzIxMjBjNGY2ZjExYThjNDE0ZTA0NDNjYTkyMjk4YzUwM2U2ZjJmMzE2ZTNjZDg1ZTk3YjgwYmE3In0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/Da5_Y2KjOSp"
+      },
+      {
+        "id": "3921447035559587743_19548057413",
+        "pk": "3921447035559587743",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "Карточка для Wildberries вручную — два часа.\nЧерез marketplacecard — тридцать секунд.\n\nAI делает описание, три названия и тридцать тегов сразу. Готово к копированию в WB.\n\nПромокод INSTA — десять бесплатных карточек.\nСсылка в шапке.\n\n#wildberries #карточкатовара #wbселлер #нейросети #ai",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "Карточка для Wildberries вручную — два часа.\nЧерез marketplacecard — тридцать секунд.\n\nAI делает описание, три названия и тридцать тегов сразу. Готово к копированию в WB.\n\nПромокод INSTA — десять бесплатных карточек.\nСсылка в шапке.\n\n#wildberries #карточкатовара #wbселлер #нейросети #ai",
+          "pk": "18083472548449263",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "DZrx01YCa-f",
+        "image_versions2": {
+          "candidates": [
+            {
+              "height": 1136,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9OIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUjgACygSinupLiRB0CD3nhdF3EtQMKJmU0lQr-yelZPg&oe=6B1D1033",
+              "width": 640
+            },
+            {
+              "height": 852,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=dst-jpg_e15_p480x480_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUyvHSj_j__2_C2UJhYJOVfZTXT-d9AvI-FC0s-3XAYQQ&oe=6B1D1033",
+              "width": 480
+            },
+            {
+              "height": 568,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=dst-jpg_e15_p320x320_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQX-lmG65AMGVgTxMf2kk63i_z0nY62NWY8O3BGzuJr0Lg&oe=6B1D1033",
+              "width": 320
+            },
+            {
+              "height": 426,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=dst-jpg_e15_p240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUu1ishM_iNduAq2GUwW6QsepY9LcMhVbvHvL1ZNmu5cA&oe=6B1D1033",
+              "width": 240
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQVTEjSF5-9pWeXsYs3PElbaVReREM_IQyt_-ZNmbdjUMw&oe=6B1D1033",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQVTEjSF5-9pWeXsYs3PElbaVReREM_IQyt_-ZNmbdjUMw&oe=6B1D1033",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQVTEjSF5-9pWeXsYs3PElbaVReREM_IQyt_-ZNmbdjUMw&oe=6B1D1033",
+              "width": 640
+            },
+            {
+              "height": 480,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s480x480_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUGPtXp7_7PkDDnTOPRl4DNGaEk5gxJxCb-uKPUECmiGQ&oe=6B1D1033",
+              "width": 480
+            },
+            {
+              "height": 320,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s320x320_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXC4WLP7uEo942VsUEdsm0K2760-OMiWhglwoGog7u9qw&oe=6B1D1033",
+              "width": 320
+            },
+            {
+              "height": 240,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s240x240_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQX6Cd3789jLqyj7Dx95achVixr8GwaobS82_64qbs9VTg&oe=6B1D1033",
+              "width": 240
+            },
+            {
+              "height": 150,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/719490367_27081090104850807_2456045598588580025_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMTQ0NzAzNTU1OTU4Nzc0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=9ClRzFhzsFAQ7kNvwHN2kcZ&_nc_oc=AdpKLFjKM11XGfm0ApOceR2e56SQJUM_Xg7bxdJ4X6J5o9CHVjUFwC5cWBeCGz2uVNE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXH_eoy2yRhQa2XhfJr7K05ti08bP989y5WPtCeoV5dsg&oe=6B1D1033",
+              "width": 150
+            }
+          ]
+        },
+        "original_height": 1920,
+        "original_width": 1080,
+        "accessibility_caption": null,
+        "video_versions": [
+          {
+            "type": 101,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNND2WvGqxXTB3edz2SER84USTeW6H5aNbrJxAzCOP0dCUJTmi5dPOydUZHwhIUnhlQnB0GJ_ctLMAmeSlGQkxA5Q_UYtqLBThS5Yk.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=0PSNFdvW5akQ7kNvwFr5Plv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjoxNDk1MjM5OTY4MzAyMzAyLCJhc3NldF9hZ2VfZGF5cyI6MTczLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4d8493952f236aa7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80RTRCMkY2REU5QzEzMjNCMDI4M0JFMTc3OUYzMDI4N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNDA1Njk5QzMzQjVFQzdBRDY4QzJGMzI3NTFEN0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8k9HytfqnBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfM192MREAdeoHZeadAQA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2mM_b4jmL9aMik_50ij36bCn_CQfOxAMFQ_e2noHtuGblUm4qoD6nSNBRkMzegI4yscG6urNSsLUIgLN-OTNFQVDg_OgB7_F_uMv-_cirbpx7KFnG5SukgQSZQ&oh=00_AQUDU0X3aqwLEF2ptBr6rhCIF2QXtbsd6kuQyiHTl3BwvA&oe=6B18F611"
+          },
+          {
+            "type": 102,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNND2WvGqxXTB3edz2SER84USTeW6H5aNbrJxAzCOP0dCUJTmi5dPOydUZHwhIUnhlQnB0GJ_ctLMAmeSlGQkxA5Q_UYtqLBThS5Yk.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=0PSNFdvW5akQ7kNvwFr5Plv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjoxNDk1MjM5OTY4MzAyMzAyLCJhc3NldF9hZ2VfZGF5cyI6MTczLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4d8493952f236aa7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80RTRCMkY2REU5QzEzMjNCMDI4M0JFMTc3OUYzMDI4N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNDA1Njk5QzMzQjVFQzdBRDY4QzJGMzI3NTFEN0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8k9HytfqnBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfM192MREAdeoHZeadAQA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2mM_b4jmL9aMik_50ij36bCn_CQfOxAMFQ_e2noHtuGblUm4qoD6nSNBRkMzegI4yscG6urNSsLUIgLN-OTNFQVDg_OgB7_F_uMv-_cirbpx7KFnG5SukgQSZQ&oh=00_AQUDU0X3aqwLEF2ptBr6rhCIF2QXtbsd6kuQyiHTl3BwvA&oe=6B18F611"
+          },
+          {
+            "type": 103,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNND2WvGqxXTB3edz2SER84USTeW6H5aNbrJxAzCOP0dCUJTmi5dPOydUZHwhIUnhlQnB0GJ_ctLMAmeSlGQkxA5Q_UYtqLBThS5Yk.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=0PSNFdvW5akQ7kNvwFr5Plv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjoxNDk1MjM5OTY4MzAyMzAyLCJhc3NldF9hZ2VfZGF5cyI6MTczLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4d8493952f236aa7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80RTRCMkY2REU5QzEzMjNCMDI4M0JFMTc3OUYzMDI4N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNDA1Njk5QzMzQjVFQzdBRDY4QzJGMzI3NTFEN0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8k9HytfqnBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfM192MREAdeoHZeadAQA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2mM_b4jmL9aMik_50ij36bCn_CQfOxAMFQ_e2noHtuGblUm4qoD6nSNBRkMzegI4yscG6urNSsLUIgLN-OTNFQVDg_OgB7_F_uMv-_cirbpx7KFnG5SukgQSZQ&oh=00_AQUDU0X3aqwLEF2ptBr6rhCIF2QXtbsd6kuQyiHTl3BwvA&oe=6B18F611"
+          }
+        ],
+        "has_audio": true,
+        "media_type": 2,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 1,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1781692938,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzkyMTQ0NzAzNTU1OTU4Nzc0MyIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyNDN8MzkyMTQ0NzAzNTU1OTU4Nzc0M3wxOTU0ODA1NzQxM3w4NDJkMTA3OTdmYWQxMTYyZDcxMTA5NjYxMmJmZGU5NDQxMzIzOTBlNzFhODdmNWIyY2QxNzU4OTYzMzJhNTUxIn0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/DZrx01YCa-f"
+      },
+      {
+        "id": "3920964398583976005_19548057413",
+        "pk": "3920964398583976005",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": []
+          },
+          "reshare_count": null,
+          "direct_reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": null,
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "DZqEFiqjRBF",
+        "image_versions2": {
+          "candidates": [
+            {
+              "height": 1136,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9OIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWt6se4OinOg22PZyF43vqUHCqYBA9DRIXTwpF8aDBCcg&oe=6B1CDCAA",
+              "width": 640
+            },
+            {
+              "height": 852,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=dst-jpg_e15_p480x480_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUqOX9ed6i384WeHuVE9pGtB0CmIy4FC4e0MeZ1UbOL_w&oe=6B1CDCAA",
+              "width": 480
+            },
+            {
+              "height": 568,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=dst-jpg_e15_p320x320_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQVyvJukMhJO4vZcHoQwkX_Ck6H2kMO2Og_mtwMmumND5A&oe=6B1CDCAA",
+              "width": 320
+            },
+            {
+              "height": 426,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=dst-jpg_e15_p240x240_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXm-wrzr-4GHUeimlQgLvyKAGCFqSNi_O3AP3CnpcHzjg&oe=6B1CDCAA",
+              "width": 240
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXrT39loXCYl1PDd71WtDQT-XTmc9pCnlVEczTgJcW6Jg&oe=6B1CDCAA",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXrT39loXCYl1PDd71WtDQT-XTmc9pCnlVEczTgJcW6Jg&oe=6B1CDCAA",
+              "width": 640
+            },
+            {
+              "height": 640,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9FIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXrT39loXCYl1PDd71WtDQT-XTmc9pCnlVEczTgJcW6Jg&oe=6B1CDCAA",
+              "width": 640
+            },
+            {
+              "height": 480,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s480x480_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQWux9b_Hc7zse_n2fDrI-z-Fag35nVjm0dBNfld4_C7UA&oe=6B1CDCAA",
+              "width": 480
+            },
+            {
+              "height": 320,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s320x320_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXvRHfe8UQMDe89YK8jRgl_Kgp4rZKqFdgWam0rPsQDAA&oe=6B1CDCAA",
+              "width": 320
+            },
+            {
+              "height": 240,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s240x240_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQUIeCJ2Wbe_Ec1FOa3805p_MPTeQJVQTuVZy3JuKLL8vA&oe=6B1CDCAA",
+              "width": 240
+            },
+            {
+              "height": 150,
+              "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/724684967_2284181808658167_123955194749167550_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MzkyMDk2NDM5ODU4Mzk3NjAwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19hZGRpdGlvbmFsX2NvdmVyX2ZyYW1lLkMzLl9DIn0%3D&_nc_ohc=VV92SDW7j8QQ7kNvwE3Y24Y&_nc_oc=AdqX395EavuCSeik3f1LelXN8cF8oOFH2PqihU0psNp42onXzs2JDSjHUA9i5LLOmsc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVBiUEAAAA&oh=00_AQXqnSF67qG4MmzEmix6QM66Xi7G8CQnixj41tYPReCHWw&oe=6B1CDCAA",
+              "width": 150
+            }
+          ]
+        },
+        "original_height": 1920,
+        "original_width": 1080,
+        "accessibility_caption": null,
+        "video_versions": [
+          {
+            "type": 101,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOcgRItgHDpUrpzZssHmuxxx-vyaPvIBKuDB17zWVZGsSrvwBYA2LfZYWuU4Dtx8Z_fK0qjgspI7TaeXSmWSL0QLBUhKfu5a5lE7-Q.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=Nrn1z1OSNkgQ7kNvwHF98_Y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjo4NDUzMDM3MTgyOTkyOTIsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dbb8886549b6ac9c&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTQ2MURGRTRGNDE0MTU1QkRERTczN0EyQUMyQTBBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmuJravZOzgAMVAigCQzMsF0AsEOVgQYk3GBJkYXNoX2Jhc2VsaW5lXzNfdjERAHXqB2XmnQEA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U43L5XkQLv4MEsnA93nCIb6syNlgdXHJX0jevEaNIfT0O07VkEmeT_fUstu6a1OPHr1sd1QcQKFglKUCPcHhWuiiPoGM0SJrHormtI0ATxqF5651BI0RrRXymJo&oh=00_AQUEPl6yBSS5p4-7Yw8TM9zy-ShYhIVdPYTc7OM0tvJRGg&oe=6B191A6B"
+          },
+          {
+            "type": 102,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOcgRItgHDpUrpzZssHmuxxx-vyaPvIBKuDB17zWVZGsSrvwBYA2LfZYWuU4Dtx8Z_fK0qjgspI7TaeXSmWSL0QLBUhKfu5a5lE7-Q.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=Nrn1z1OSNkgQ7kNvwHF98_Y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjo4NDUzMDM3MTgyOTkyOTIsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dbb8886549b6ac9c&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTQ2MURGRTRGNDE0MTU1QkRERTczN0EyQUMyQTBBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmuJravZOzgAMVAigCQzMsF0AsEOVgQYk3GBJkYXNoX2Jhc2VsaW5lXzNfdjERAHXqB2XmnQEA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U43L5XkQLv4MEsnA93nCIb6syNlgdXHJX0jevEaNIfT0O07VkEmeT_fUstu6a1OPHr1sd1QcQKFglKUCPcHhWuiiPoGM0SJrHormtI0ATxqF5651BI0RrRXymJo&oh=00_AQUEPl6yBSS5p4-7Yw8TM9zy-ShYhIVdPYTc7OM0tvJRGg&oe=6B191A6B"
+          },
+          {
+            "type": 103,
+            "url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOcgRItgHDpUrpzZssHmuxxx-vyaPvIBKuDB17zWVZGsSrvwBYA2LfZYWuU4Dtx8Z_fK0qjgspI7TaeXSmWSL0QLBUhKfu5a5lE7-Q.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=Nrn1z1OSNkgQ7kNvwHF98_Y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4zNjAuZGFzaF9iYXNlbGluZV8zX3YxIiwieHB2X2Fzc2V0X2lkIjo4NDUzMDM3MTgyOTkyOTIsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dbb8886549b6ac9c&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTQ2MURGRTRGNDE0MTU1QkRERTczN0EyQUMyQTBBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmuJravZOzgAMVAigCQzMsF0AsEOVgQYk3GBJkYXNoX2Jhc2VsaW5lXzNfdjERAHXqB2XmnQEA&_nc_gid=AI_agv2gf5gzO90uwaKjFw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U43L5XkQLv4MEsnA93nCIb6syNlgdXHJX0jevEaNIfT0O07VkEmeT_fUstu6a1OPHr1sd1QcQKFglKUCPcHhWuiiPoGM0SJrHormtI0ATxqF5651BI0RrRXymJo&oh=00_AQUEPl6yBSS5p4-7Yw8TM9zy-ShYhIVdPYTc7OM0tvJRGg&oe=6B191A6B"
+          }
+        ],
+        "has_audio": false,
+        "media_type": 2,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1781635404,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzkyMDk2NDM5ODU4Mzk3NjAwNSIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMjN8MzkyMDk2NDM5ODU4Mzk3NjAwNXwxOTU0ODA1NzQxM3xlYzg3OTVkODYwMDcwMjYwNDUxMzRiMTkyOTdlOTRkNDhlMDQzYTA5YTY5NGZmZmZlZDc1ZDQ3ZDZmMzIwNTY2In0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/DZqEFiqjRBF"
+      },
+      {
+        "id": "3919848938845032551_19548057413",
+        "pk": "3919848938845032551",
+        "user": {
+          "friendship_status": null,
+          "pk": "19548057413",
+          "profile_pic_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-19/724118702_18117809695649414_2527128022578580841_n.jpg?stp=dst-jpg_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_cat=102&_nc_oc=Q6cZ2gEdBIQx512hu3_j7JYoxLGiBtUqWpmp8Na3J37OzMHNHyKqwGw_VDufMuMCIw5PR4g&_nc_ohc=GHYQJJVWzqYQ7kNvwHPKYZg&_nc_gid=AI_agv2gf5gzO90uwaKjFw&edm=AA3DLpEBAAAA&ccb=7-5&_nc_ct=RQAsPBUCFQIAAAA&oh=00_AQVclkwwqRpihIvb-x0KJHq0M5GnyGdvHh3ysZjMhzYr4Q&oe=6B1D0684&_nc_sid=d92198",
+          "username": "marketplacecard",
+          "id": "19548057413",
+          "transparency_label": null,
+          "transparency_product": null,
+          "transparency_product_enabled": false,
+          "is_verified": false,
+          "text_post_app_is_private": false,
+          "has_onboarded_to_text_post_app": true
+        },
+        "text_post_app_info": {
+          "show_header_follow": false,
+          "is_markup": false,
+          "custom_feed_preview_info": null,
+          "link_preview_attachment": null,
+          "linked_inline_media": null,
+          "special_effects_enabled_str": "",
+          "text_fragments": {
+            "fragments": [
+              {
+                "fragment_type": "plaintext",
+                "link_fragment": null,
+                "mention_fragment": null,
+                "plaintext": "5 принципов, которые делают карточку Wildberries сильной.\n\nНе выдуманные секреты алгоритма — общие правила SEO и наш опыт на сотнях карточек.\n\nСохрани цепочку, при следующей карточке пригодится. ↓",
+                "tag_fragment": null,
+                "linkified_web_url": null
+              }
+            ]
+          },
+          "reshare_count": null,
+          "direct_reply_count": 6,
+          "repost_count": 0,
+          "quote_count": 0,
+          "share_info": {
+            "quoted_attachment_author_attribution_allowed": true,
+            "quoted_attachment_post_unavailable": false,
+            "quoted_attachment_post": null,
+            "quoted_post": null,
+            "reposted_post": null
+          },
+          "reply_to_author": null,
+          "reply_control": "everyone",
+          "private_reply_partner": null,
+          "self_thread_count": 0,
+          "tag_header": null,
+          "root_post_author": null,
+          "pinned_post_info": {
+            "is_pinned_to_parent_post": false,
+            "is_pinned_to_profile": false
+          },
+          "related_trends_info": null,
+          "is_reply": false,
+          "is_post_unavailable": false,
+          "post_unavailable_reason": null,
+          "hush_info": null
+        },
+        "is_paid_partnership": false,
+        "audio": null,
+        "caption": {
+          "text": "5 принципов, которые делают карточку Wildberries сильной.\n\nНе выдуманные секреты алгоритма — общие правила SEO и наш опыт на сотнях карточек.\n\nСохрани цепочку, при следующей карточке пригодится. ↓",
+          "pk": "18082557098640632",
+          "has_translation": true
+        },
+        "caption_is_edited": false,
+        "transcription_data": null,
+        "carousel_media": null,
+        "code": "DZmGdd1DNBn",
+        "image_versions2": {
+          "candidates": []
+        },
+        "original_height": 612,
+        "original_width": 612,
+        "accessibility_caption": null,
+        "video_versions": null,
+        "has_audio": null,
+        "media_type": 19,
+        "caption_add_on": null,
+        "giphy_media_info": null,
+        "media_overlay_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "sharing_friction_payload": null
+        },
+        "like_count": 0,
+        "metaPlace": null,
+        "meta_place": null,
+        "gen_ai_detection_method": {
+          "detection_method": "NONE"
+        },
+        "taken_at": 1781502428,
+        "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjpmYWxzZSwidXVpZCI6IkE3QmxYVG9nenVEYzkyQXVRSWVZOFMwMzkxOTg0ODkzODg0NTAzMjU1MSIsInNlcnZlcl90b2tlbiI6IjE3OTY2NzgzNjUyMzl8MzkxOTg0ODkzODg0NTAzMjU1MXwxOTU0ODA1NzQxM3w2ODcyNjcyMzI4YzZiYTIxZThjZDk5NWVmMWYyODUxNmE5NjUxN2NhNmJjMjk1ZWFmMjQyZGQ5ZDgyYTI3NGU4In0sInNpZ25hdHVyZSI6IiJ9",
+        "logging_info_token": null,
+        "like_and_view_counts_disabled": false,
+        "url": "https://www.threads.com/@marketplacecard/post/DZmGdd1DNBn"
+      }
+    ]
+  }
+}
